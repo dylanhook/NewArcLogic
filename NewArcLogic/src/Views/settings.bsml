@@ -1,0 +1,11 @@
+<scroll-view>
+    <vertical pad-top="5" spacing="2" horizontal-fit="PreferredSize">
+        <horizontal preferred-width="70">
+            <checkbox-setting apply-on-change="true" value="Enabled" text="NewArcLogic" hover-hint="Toggles the mods functionality" bind-value="true"/>
+        </horizontal>
+    </vertical>
+
+    <vertical pad-top="50">
+        <text text='mod by youtube.com/dylanhook' align='Center' font-size='3' color='#888888'/>
+    </vertical>
+</scroll-view>
